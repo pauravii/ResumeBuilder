@@ -1,9 +1,4 @@
 
-Pauravi Desai
-1:32 PM (0 minutes ago)
-to me
-
-
 import os
 import bcrypt
 
