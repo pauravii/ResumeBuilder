@@ -1,4 +1,6 @@
-
+<p align="center">
+  <img src="screenshots/resumego-banner.png" alt="ResumeGo Online Resume Builder" width="100%">
+</p>
 # ResumeGo – Online Resume Builder
 
 <p align="center">
@@ -50,7 +52,6 @@ ResumeGo aims to make resume creation simpler, more organized, and accessible th
 
 ### 5. PDF Generation
 - Resume preview.
-- Download resume as a PDF document.
 ## 📸 Project Screenshots
 
 ### 1. Login Page
@@ -62,13 +63,14 @@ ResumeGo aims to make resume creation simpler, more organized, and accessible th
 ### 3. Dashboard
 ![ResumeGo Dashboard](screenshots/dashboard1.png)
 
-![ResumeGo Dashboard - Additional View](screenshots/dashboard2.png)
+### 4. Dashboard – Additional View
+![ResumeGo Dashboard Details](screenshots/dashboard2.png)
 
-### 4. Resume Template Selection
-![Resume Template Selection](screenshots/templateselection.png)
+### 5. Resume Template Selection
+![ResumeGo Template Selection](screenshots/templateselection.png)
 
-### 5. Resume Preview
-![Generated Resume Preview](screenshots/preview.png)
+### 6. Generated Resume Preview
+![ResumeGo Resume Preview](screenshots/preview.png)
 
 ## 🛠️ Technologies Used
 
