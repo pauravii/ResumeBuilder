@@ -51,6 +51,24 @@ ResumeGo aims to make resume creation simpler, more organized, and accessible th
 ### 5. PDF Generation
 - Resume preview.
 - Download resume as a PDF document.
+## 📸 Project Screenshots
+
+### 1. Login Page
+![ResumeGo Login](screenshots/login.png)
+
+### 2. Signup Page
+![ResumeGo Signup](screenshots/signup.png)
+
+### 3. Dashboard
+![ResumeGo Dashboard](screenshots/dashboard1.png)
+
+![ResumeGo Dashboard - Additional View](screenshots/dashboard2.png)
+
+### 4. Resume Template Selection
+![Resume Template Selection](screenshots/templateselection.png)
+
+### 5. Resume Preview
+![Generated Resume Preview](screenshots/preview.png)
 
 ## 🛠️ Technologies Used
 
