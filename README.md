@@ -49,26 +49,25 @@ ResumeGo aims to make resume creation simpler, more organized, and accessible th
 - Option to return and edit entered information.
 
 ### 5. PDF Generation
-- Resume preview.
-## 📸 Project Screenshots
+- Resume preview.## 📸 Project Screenshots
 
 ### 1. Login Page
-![ResumeGo Login](screenshots/login.png)
+![Login Page](screenshots/login.png)
 
 ### 2. Signup Page
-![ResumeGo Signup](screenshots/signup.png)
+![Signup Page](screenshots/signup.png)
 
 ### 3. Dashboard
-![ResumeGo Dashboard](screenshots/dashboard1.png)
+![Dashboard](screenshots/dashboard1.png)
 
 ### 4. Dashboard – Additional View
-![ResumeGo Dashboard Details](screenshots/dashboard2.png)
+![Dashboard Details](screenshots/dashboard2.png)
 
 ### 5. Resume Template Selection
-![ResumeGo Template Selection](screenshots/templateselection.png)
+![Template Selection](screenshots/templateselection.png)
 
-### 6. Generated Resume Preview
-![ResumeGo Resume Preview](screenshots/preview.png)
+### 6. Resume Preview
+![Resume Preview](screenshots/preview.png)
 
 ## 🛠️ Technologies Used
 
