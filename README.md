@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="screenshots/resumego-banner.png" alt="ResumeGo Online Resume Builder" width="100%">
-</p>
+
 # ResumeGo – Online Resume Builder
 
 <p align="center">
